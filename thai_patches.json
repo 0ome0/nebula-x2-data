@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "updated": "2026-12-11",
+ "games": [
+  {
+   "title": "God of War",
+   "team": "แมแปว",
+   "version": "USA",
+   "match": [
+    "god of war"
+   ]
+  },
+  {
+   "title": "God of War II",
+   "team": "แมแปว",
+   "version": "USA",
+   "match": [
+    "god of war ii",
+    "god of war 2"
+   ]
+  },
+  {
+   "title": "Resident Evil 4",
+   "team": "แมแปว",
+   "version": "USA",
+   "match": [
+    "resident evil 4",
+    "biohazard 4"
+   ]
+  },
+  {
+   "title": "Onimusha: Warlords",
+   "team": "แมแปว",
+   "version": "USA",
+   "match": [
+    "onimusha warlords",
+    "onimusha 1"
+   ]
+  },
+  {
+   "title": "Tenchu: Wrath of Heaven",
+   "team": "แมแปว",
+   "version": "",
+   "match": [
+    "tenchu wrath of heaven",
+    "tenchu san"
+   ]
+  },
+  {
+   "title": "Captain Tsubasa",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "",
+   "match": [
+    "captain tsubasa"
+   ]
+  },
+  {
+   "title": "Dragon Quest Characters: Torneko no Daibouken 3",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "Japan",
+   "match": [
+    "torneko"
+   ]
+  },
+  {
+   "title": "Front Mission 5: Scars of the War",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "Japan",
+   "match": [
+    "front mission 5"
+   ]
+  },
+  {
+   "title": "Harvest Moon: A Wonderful Life Special Edition",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "",
+   "match": [
+    "harvest moon a wonderful life",
+    "bokujou monogatari oh wonderful life"
+   ]
+  },
+  {
+   "title": "Mana Khemia: Alchemists of Al-Revis",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "",
+   "match": [
+    "mana khemia"
+   ]
+  },
+  {
+   "title": "Shadow Hearts: Covenant",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "",
+   "match": [
+    "shadow hearts covenant",
+    "shadow hearts ii"
+   ]
+  },
+  {
+   "title": "Tales of the Abyss",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "",
+   "match": [
+    "tales of the abyss"
+   ]
+  },
+  {
+   "title": "Wild Arms: The Vth Vanguard",
+   "team": "ตลับเกมภาษาไทย",
+   "version": "",
+   "match": [
+    "wild arms the vth vanguard",
+    "wild arms 5",
+    "wild arms the 5th vanguard"
+   ]
+  },
+  {
+   "title": "Dragon Quest V: Hand of the Heavenly Bride",
+   "team": "Monster แปล",
+   "version": "Japan",
+   "match": [
+    "dragon quest v",
+    "dragon quest 5"
+   ]
+  },
+  {
+   "title": "Dokapon DX: Wataru Sekai wa Oni Darake",
+   "team": "Memory Card TH",
+   "version": "Japan",
+   "match": [
+    "dokapon dx"
+   ]
+  }
+ ]
+}
