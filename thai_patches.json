@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-11",
  "games": [
   {
@@ -10,7 +10,8 @@
     "god of war"
    ],
    "serial": "SCUS-97399",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97399.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97399.jpg",
+   "url": "https://maepaew.com/patch?game=17"
   },
   {
    "title": "God of War II",
@@ -21,7 +22,8 @@
     "god of war 2"
    ],
    "serial": "SCUS-97481",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97481.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97481.jpg",
+   "url": "https://maepaew.com/patch?game=18"
   },
   {
    "title": "Resident Evil 4",
@@ -32,7 +34,8 @@
     "biohazard 4"
    ],
    "serial": "SLUS-21134",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21134.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21134.jpg",
+   "url": "https://maepaew.com/patch?game=11"
   },
   {
    "title": "Onimusha: Warlords",
@@ -43,7 +46,8 @@
     "onimusha 1"
    ],
    "serial": "SLUS-20018",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20018.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20018.jpg",
+   "url": "https://maepaew.com/patch?game=15"
   },
   {
    "title": "Tenchu: Wrath of Heaven",
@@ -54,7 +58,8 @@
     "tenchu san"
    ],
    "serial": "SLUS-20397",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20397.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20397.jpg",
+   "url": "https://maepaew.com/patch?game=12"
   },
   {
    "title": "Captain Tsubasa",
@@ -64,7 +69,8 @@
     "captain tsubasa"
    ],
    "serial": "SLPS-25691",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25691.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25691.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=captain-tsubasa-ps2"
   },
   {
    "title": "Dragon Quest Characters: Torneko no Daibouken 3",
@@ -74,7 +80,8 @@
     "torneko"
    ],
    "serial": "SLPM-62199",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-62199.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-62199.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=torneko-no-daibouken-3"
   },
   {
    "title": "Front Mission 5: Scars of the War",
@@ -84,7 +91,8 @@
     "front mission 5"
    ],
    "serial": "SLPM-66205",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-66205.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-66205.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=front-mission-5"
   },
   {
    "title": "Harvest Moon: A Wonderful Life Special Edition",
@@ -95,7 +103,8 @@
     "bokujou monogatari oh wonderful life"
    ],
    "serial": "SLUS-21171",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21171.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21171.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=harvest-moon-a-wonderful-life"
   },
   {
    "title": "Mana Khemia: Alchemists of Al-Revis",
@@ -105,7 +114,8 @@
     "mana khemia"
    ],
    "serial": "SLUS-21735",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21735.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21735.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=mana-khemia"
   },
   {
    "title": "Shadow Hearts: Covenant",
@@ -116,7 +126,8 @@
     "shadow hearts ii"
    ],
    "serial": "SLUS-21041",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21041.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21041.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=shadow-hearts-covenant"
   },
   {
    "title": "Tales of the Abyss",
@@ -126,7 +137,8 @@
     "tales of the abyss"
    ],
    "serial": "SLUS-21386",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21386.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21386.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=tales-of-the-abyss-ps2"
   },
   {
    "title": "Wild Arms: The Vth Vanguard",
@@ -138,7 +150,8 @@
     "wild arms the 5th vanguard"
    ],
    "serial": "SLUS-21615",
-   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21615.jpg"
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21615.jpg",
+   "url": "https://talub-game-thai.pages.dev/game.html?game=wild-arms-5"
   },
   {
    "title": "Dragon Quest V: Hand of the Heavenly Bride",
