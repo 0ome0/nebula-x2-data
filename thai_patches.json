@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-11",
  "games": [
   {
@@ -8,7 +8,9 @@
    "version": "USA",
    "match": [
     "god of war"
-   ]
+   ],
+   "serial": "SCUS-97399",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97399.jpg"
   },
   {
    "title": "God of War II",
@@ -17,7 +19,9 @@
    "match": [
     "god of war ii",
     "god of war 2"
-   ]
+   ],
+   "serial": "SCUS-97481",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97481.jpg"
   },
   {
    "title": "Resident Evil 4",
@@ -26,7 +30,9 @@
    "match": [
     "resident evil 4",
     "biohazard 4"
-   ]
+   ],
+   "serial": "SLUS-21134",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21134.jpg"
   },
   {
    "title": "Onimusha: Warlords",
@@ -35,7 +41,9 @@
    "match": [
     "onimusha warlords",
     "onimusha 1"
-   ]
+   ],
+   "serial": "SLUS-20018",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20018.jpg"
   },
   {
    "title": "Tenchu: Wrath of Heaven",
@@ -44,7 +52,9 @@
    "match": [
     "tenchu wrath of heaven",
     "tenchu san"
-   ]
+   ],
+   "serial": "SLUS-20397",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20397.jpg"
   },
   {
    "title": "Captain Tsubasa",
@@ -52,7 +62,9 @@
    "version": "",
    "match": [
     "captain tsubasa"
-   ]
+   ],
+   "serial": "SLPS-25691",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-25691.jpg"
   },
   {
    "title": "Dragon Quest Characters: Torneko no Daibouken 3",
@@ -60,7 +72,9 @@
    "version": "Japan",
    "match": [
     "torneko"
-   ]
+   ],
+   "serial": "SLPM-62199",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-62199.jpg"
   },
   {
    "title": "Front Mission 5: Scars of the War",
@@ -68,7 +82,9 @@
    "version": "Japan",
    "match": [
     "front mission 5"
-   ]
+   ],
+   "serial": "SLPM-66205",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-66205.jpg"
   },
   {
    "title": "Harvest Moon: A Wonderful Life Special Edition",
@@ -77,7 +93,9 @@
    "match": [
     "harvest moon a wonderful life",
     "bokujou monogatari oh wonderful life"
-   ]
+   ],
+   "serial": "SLUS-21171",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21171.jpg"
   },
   {
    "title": "Mana Khemia: Alchemists of Al-Revis",
@@ -85,7 +103,9 @@
    "version": "",
    "match": [
     "mana khemia"
-   ]
+   ],
+   "serial": "SLUS-21735",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21735.jpg"
   },
   {
    "title": "Shadow Hearts: Covenant",
@@ -94,7 +114,9 @@
    "match": [
     "shadow hearts covenant",
     "shadow hearts ii"
-   ]
+   ],
+   "serial": "SLUS-21041",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21041.jpg"
   },
   {
    "title": "Tales of the Abyss",
@@ -102,7 +124,9 @@
    "version": "",
    "match": [
     "tales of the abyss"
-   ]
+   ],
+   "serial": "SLUS-21386",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21386.jpg"
   },
   {
    "title": "Wild Arms: The Vth Vanguard",
@@ -112,7 +136,9 @@
     "wild arms the vth vanguard",
     "wild arms 5",
     "wild arms the 5th vanguard"
-   ]
+   ],
+   "serial": "SLUS-21615",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21615.jpg"
   },
   {
    "title": "Dragon Quest V: Hand of the Heavenly Bride",
@@ -121,7 +147,9 @@
    "match": [
     "dragon quest v",
     "dragon quest 5"
-   ]
+   ],
+   "serial": "SLPM-65555",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-65555.jpg"
   },
   {
    "title": "Dokapon DX: Wataru Sekai wa Oni Darake",
@@ -129,7 +157,9 @@
    "version": "Japan",
    "match": [
     "dokapon dx"
-   ]
+   ],
+   "serial": "SLPM-65615",
+   "cover": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPM-65615.jpg"
   }
  ]
 }
